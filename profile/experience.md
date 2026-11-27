@@ -15,6 +15,7 @@
 	- Implemented a re-occuring 'Dev Strat' meeting. This was a cross-team initiative which guided architecture across the technical team. 
 	- Founded an AI working group - responsbile for introducing AI integrations across the organization.
   - Oversaw the technical integration during the Quartz acquisition. This included working with contractors who assisted with the migration.
+  - Led development of Duplex API - public API for partner integration with multi-region active-active failover architecture, built on AWS API Gateway/Lambda (moved to Fargate).
 
 ## Software Architect | Shift (a Redbrick subsidiary)
 - Dates: 2022 - 2024

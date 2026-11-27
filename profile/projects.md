@@ -15,7 +15,11 @@
 - **Result:** Reliability improved, both by feel and by measurement, and rollbacks virtually disappeared. Two key initiatives followed:
   1. A major overhaul of the feature flagging solution, which had been the top source of bugs requiring rollbacks.
   2. Regular performance tickets across services, such as data querying and caching.
-
+### Duplex API - Partner Integration Platform (2024-2025)
+- **Situation:** Duplex needed to provide content to external partners through a reliable, scalable API integration platform.
+- **Task:** Design and build a public API for partner integration with high reliability and throughput requirements.
+- **Action:** Led development of Duplex API using AWS API Gateway and Lambda (later migrated to Fargate). Implemented multi-region active-active failover architecture for high availability. Designed API key management system for partner access control. Ensured the API met partner throughput requirements.
+- **Result:** Successfully delivered public API for partner integration. The multi-region architecture provided high availability, and the API met all partner throughput requirements. The platform enabled content distribution to external partners.
 ## Shift / Redbrick
 
 ### OneNews Re-platform (2024)
