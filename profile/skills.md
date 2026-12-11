@@ -31,8 +31,10 @@
 - Kubernetes home lab running k3s (personal; not yet decided whether to include on resumes)
 - CI/CD pipelines
 
-## AI-assisted development
-- OpenAI API integration for summarization and retrieval augmentation
+## AI and applied ML
+- OpenAI API integration for summarization, retrieval augmentation, and batch content processing
+- AI pipeline design for ingestion, ranking, filtering, and augmentation workflows
+- Cost, latency, and runtime tuning for LLM-backed production workloads
 - Claude Code
 - GitHub CoPilot
 - Spec-driven development with Spec-Kit and OpenSpec
@@ -42,9 +44,11 @@
 - OpenSearch
 - Redis
 - RabbitMQ
+- Service level objectives (SLOs) and reliability engineering (DataDog)
+- Observability, alerting, recording rules, and incident readiness
 - Distributed locking and workload coordination
 - Thread-pool and concurrency tuning
-- Observability, alerting, and incident readiness
+- Capacity, performance, and runtime optimization
 
 
 ## Technical leadership and delivery
