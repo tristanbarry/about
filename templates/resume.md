@@ -1,36 +1,32 @@
-# [Full Name]
+# [Full Name] | [Phone] | [Email] | [City, Region]
 
-[Phone] | [Email] | [City, Region]
+<!-- Masthead: name first, then only supplied contact fields on the same line or directly beneath. Use city and region only; never include a street address. -->
 
-<!-- Include only supplied contact fields. Use city and region only; never include a street address. -->
-
-## PROFESSIONAL SUMMARY
-
-[A concise, evidence-based summary aligned to the target role. Use a warm, direct voice; omit if the source material does not support one.]
-
-## CORE STRENGTHS
-
-[Three or four concise, evidence-based strengths.]
+[Summary paragraph, no heading. Four to six lines, first person, warm and direct. Name a role identity aligned to the target, the main kind of work, and one distinctive substantiated outcome. Omit if the source material does not support one.]
 
 ## TECHNICAL SKILLS
 
-[Relevant skills grouped by category for quick scanning.]
+- **[Category]:** [Skill, skill, skill]
+- **[Category]:** [Skill, skill, skill]
 
-## CAREER EXPERIENCE
+<!-- Four to six categories, most role-relevant first. -->
 
-### [Organization] | [Job Title]
+## EXPERIENCE
 
-*[Location] | [Month YYYY - Month YYYY]*
-[Brief role context and scope.]
-- [Responsibility, collaboration, or leadership contribution.]
+### [Job Title] | [Organization]
 
-## SELECTED PROJECTS
+*[City, Region] | [Month YYYY - Month YYYY]* [One-sentence role context and scope.]
 
-### [Project Name]
+- [Accomplishment: what you did, the tools or scale involved, and the substantiated outcome.]
+- [Accomplishment, leadership, coaching, or collaboration contribution.]
 
-- [Relevant implementation and substantiated outcome.]
+<!-- Three or four bullets for recent or most relevant roles; one to three for older roles. Technical project detail lives here; there is no separate projects section. -->
 
-## QUALIFICATIONS
+## EARLIER ROLES
+
+- **[Job Title], [Organization]** ([YYYY - YYYY]): [One-line description of the work and tools.]
+
+## EDUCATION AND CERTIFICATIONS
 
 - [Credential or certification] | [Institution or issuer] | [Year]
 

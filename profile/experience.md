@@ -16,6 +16,8 @@
 	- Founded an AI working group - responsbile for introducing AI integrations across the organization.
   - Oversaw the technical integration during the Quartz acquisition. This included working with contractors who assisted with the migration.
   - Led development of Duplex API - public API for partner integration with multi-region active-active failover architecture, built on AWS API Gateway/Lambda (moved to Fargate).
+	- Built and operated a Python batch news ingestion pipeline using AWS Step Functions and Lambda. The service ingested, ranked, filtered, and augmented vendor content for 50+ regions and languages using OpenAI, then wrote processed content to PostgreSQL and OpenSearch. Tuned runtime and augmentation strategies to maintain a 15-20 minute batch window and control OpenAI costs, supported by service metrics and SLOs.
+  - Used Terraform for non-aws resources like GCP and CloudFlare.
 
 ## Software Architect | Shift (a Redbrick subsidiary)
 - Dates: 2022 - 2024
@@ -23,7 +25,6 @@
 - Context: Shift is a productivity tool for organizing multiple email and online accounts. This has an onliny 'synchronization' component as well as a chromium based desktop application.
 - Scope: Provided software architecture and hands-on technical leadership across product upgrades and service migration.
 - Responsibilities:
-	- Coordinated front-end and back-end teams through phased major-version rollouts using migration KPIs.
 	- Provided design and architecture input to six technical teams on new projects and initiatives.
 	- Led an AWS service migration moving key API services to their own AWS accounts. Used tools like CDK and code-pipeline which introduced IaC and deployments across the delivery teams.
 	- Supported GDPR-related requests at Shift.

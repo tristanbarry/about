@@ -15,11 +15,24 @@
 - **Result:** Reliability improved, both by feel and by measurement, and rollbacks virtually disappeared. Two key initiatives followed:
   1. A major overhaul of the feature flagging solution, which had been the top source of bugs requiring rollbacks.
   2. Regular performance tickets across services, such as data querying and caching.
+
+### Global News Data Ingestion Pipeline (2024-2025)
+- **Situation:** Duplex needed to ingest and prepare vendor news content for OneNews across more than 50 regions and languages.
+- **Task:** Build a batch pipeline that could produce ranked, filtered, and augmented content within a predictable cost and runtime envelope.
+- **Action:** Built the pipeline in Python using AWS Step Functions and Lambda. Orchestrated vendor ingestion, ranking, content filtering, OpenAI-powered summarization and retrieval augmentation, and writes to PostgreSQL and OpenSearch. Defined and maintained service metrics and SLOs, tuned filtering and augmentation strategies to control OpenAI spend, and optimized the workflow to complete within 15-20 minutes.
+- **Result:** Delivered an efficient, cost-controlled ingestion service supporting content for over 50 regions and languages, with measurable runtime and cost targets.
+
 ### Duplex API - Partner Integration Platform (2024-2025)
 - **Situation:** Duplex needed to provide content to external partners through a reliable, scalable API integration platform.
 - **Task:** Design and build a public API for partner integration with high reliability and throughput requirements.
 - **Action:** Led development of Duplex API using AWS API Gateway and Lambda (later migrated to Fargate). Implemented multi-region active-active failover architecture for high availability. Designed API key management system for partner access control. Ensured the API met partner throughput requirements.
 - **Result:** Successfully delivered public API for partner integration. The multi-region architecture provided high availability, and the API met all partner throughput requirements. The platform enabled content distribution to external partners.
+### CI/CD with GitHub Actions and Shell Scripting (2022-2026, Shift and Duplex)
+- **Situation:** Delivery teams at Shift and Duplex needed reliable, repeatable build and deployment pipelines.
+- **Task:** Build and maintain CI/CD for the services and applications across both organizations.
+- **Action:** Used GitHub Actions for CI/CD across all Shift and Duplex work, backed by shell (Bash) scripting to configure the CI/CD environments.
+- **Result:** Reliable and effecient CI/CD pipelines. Chromium build tasks were delegated to dedicated runner with local build caches to improve performance, reducing CI / CD time.
+
 ## Shift / Redbrick
 
 ### OneNews Re-platform (2024)

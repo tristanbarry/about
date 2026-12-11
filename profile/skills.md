@@ -18,21 +18,28 @@
 - Amazon Web Services (AWS)
 - AWS IAM, including least-privilege role design and security reviews
 - AWS CDK / CloudFormation
+- Terraform, Ansible
+- AWS Step Functions
 - Amazon S3, SQS, Lambda, API Gateway, DynamoDB, IAM, EC2, and Elastic Beanstalk
 - AWS Code Pipeline
 - Docker
 - Kubernetes
 - Jenkins
 - Ansible
+- GitHub Actions (used for CI/CD across all Shift and Duplex work)
+- Bash / shell scripting (used to configure CI/CD environments)
+- Kubernetes home lab running k3s (personal; not yet decided whether to include on resumes)
 - CI/CD pipelines
 
 ## AI-assisted development
+- OpenAI API integration for summarization and retrieval augmentation
 - Claude Code
 - GitHub CoPilot
 - Spec-driven development with Spec-Kit and OpenSpec
 
 ## Data, messaging, and reliability
 - PostgreSQL
+- OpenSearch
 - Redis
 - RabbitMQ
 - Distributed locking and workload coordination
