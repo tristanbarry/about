@@ -3,31 +3,35 @@
 ## Director of Technology | Duplex (a Redbrick subsidiary)
 - Dates: 2024 - 2026
 - Location: Victoria, BC
-- Context: Led engineering for two product lines and 10 direct reports. Partnered with executive leadership to turn company strategy into a technical roadmap for delivery teams supporting qz.com and OneNews.
+- Context: Served in a hands-on player-coach technical leadership role across two product lines after Duplex spun out of Shift Browser. Led engineering strategy and delivery while retaining direct responsibility for implementation and operational work on SLOs, observability, and site reliability for qz.com and OneNews. Also led 10 direct reports.
 - Scope:
   - Oversaw two technical teams and introduced Scrum to organize delivery work.
   - The teams supported two core products:
-    - Quartz (qz.com), a publishing platform used by an editorial team.
-    - OneNews, an ad-supported content aggregation and recommendation platform integrated into partner products.
+    - Quartz (qz.com), a publishing platform used by an editorial team and serving over 100,000 user sessions per day.
+    - OneNews, an ad-supported content aggregation and recommendation platform that monetized browser homepages/new-tab experiences, provided news content for 50+ regions and languages, and supported experiences serving 1-2 million monthly active users.
 - Responsibilities:
   - Owned service reliability, uptime, and performance targets across qz.com and OneNews, aligning feature delivery with operational expectations for production systems.
   - Defined and operationalized SLOs for 6 services with a 99.9% uptime target, improved monitoring and observability coverage, and used SLO misses to prioritize reliability and technical debt work. Any availability dips were investigated and remediated, and OneNews rollbacks dropped from a weekly occurrence to nearly zero.
   - Introduced a recurring cross-team architecture forum to guide platform decisions and technical strategy.
   - Founded an AI working group to identify and deliver practical AI integrations across the organization. The led to introducing spec-driven development in the engineering teams, and cross-team knowledge sharing.
   - Oversaw the technical integration during the Quartz acquisition, including migration planning and contractor coordination.
+  - Improved Quartz PageSpeed Insights scores and front-end resiliency through server-side rendering, smaller JavaScript payloads, and Varnish caching with stale-while-revalidate and stale-while-error behavior. Used OpenFeature for controlled feature testing and iteration.
+  - Built and deployed WYSIWYG editing tools that gave the editorial team more control over article content.
   - Led development of the Duplex API, a public partner platform with multi-region active-active failover, first on AWS API Gateway and Lambda and later on AWS Fargate.
   - Built and operated a Python batch news ingestion pipeline with AWS Step Functions and Lambda. The service processed about 10,000 documents per day from roughly six vendors, ranked, filtered, and augmented content for 50+ regions and languages with OpenAI, then wrote processed data to PostgreSQL and OpenSearch for experiences serving 1-2 million monthly active users. Tuned runtime, retry behavior, and article selection to hold p95 batch runtime to 15 minutes while reducing OpenAI costs by about 40%, backed by service metrics and SLOs.
   - Used Terraform for infrastructure beyond AWS, including GCP and Cloudflare.
 
-## Software Architect | Shift (a Redbrick subsidiary)
+## Software Architect | Shift Browser (a Redbrick subsidiary)
 - Dates: 2022 - 2024
 - Location: Victoria, BC
-- Context: Shift is a productivity tool for organizing multiple email and online accounts. This has an onliny 'synchronization' component as well as a chromium based desktop application.
-- Scope: Provided software architecture and hands-on technical leadership across product upgrades and service migration.
+- Context: Shift Browser is a Chromium-based browser and productivity tool for organizing multiple online accounts, with a SaaS synchronization offering and desktop application. The product operated in the browser/search space, monetized search-bar activity, and served 1-2 million monthly active users.
+- Scope: Provided software architecture and hands-on technical leadership across product upgrades, service migration, and browser-adjacent monetization systems.
 - Responsibilities:
 	- Provided design and architecture input to six technical teams on new projects and initiatives.
+	- Led the design and first React implementation for an ambitious modular UI that let users drag components anywhere on screen. Decoupled the interface from Chromium APIs, developed behind feature flags, and used Storybook for rapid iteration and regression testing.
 	- Led an AWS service migration moving key API services to their own AWS accounts. Used tools like CDK and code-pipeline which introduced IaC and deployments across the delivery teams.
 	- Supported GDPR-related requests at Shift.
+	- Supported architecture for browser, synchronization, and monetization systems in a product space overlapping search, browser UX, and SaaS account management.
 
 ## Software Development Engineer II | AbeBooks (an Amazon subsidiary)
 - Dates: 2019 - 2021

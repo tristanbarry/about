@@ -10,6 +10,12 @@
 ## Front end and application development
 - React / NextJs
 - Vue.Js
+- Server-side rendering
+- Front-end bundle and performance optimization
+- WYSIWYG editor tooling
+- Chromium-based browser product architecture
+- Browser search-bar and homepage/new-tab monetization systems
+- SaaS synchronization and account-management systems
 
 
 ## Cloud and infrastructure
@@ -44,6 +50,8 @@
 - OpenSearch
 - Redis
 - RabbitMQ
+- Varnish
+- OpenFeature
 - Service level objectives (SLOs) and reliability engineering (DataDog)
 - Observability, alerting, recording rules, and incident readiness
 - Distributed locking and workload coordination

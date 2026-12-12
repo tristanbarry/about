@@ -3,10 +3,10 @@
 ## Duplex / Redbrick
 
 ### Quartz Acquisition and Migration (2025)
-- **Situation:** Duplex acquired the qz.com publishing platform from G/O Media. The platform was powered by Payload CMS and MongoDB, and content dating back to the site's 2012 launch had to be migrated.
+- **Situation:** Duplex acquired the qz.com publishing platform from G/O Media. The platform was powered by Payload CMS and MongoDB, served over 100,000 user sessions per day, and contained content dating back to the site's 2012 launch that had to be migrated.
 - **Task:** Oversee the technical acquisition and migrate the platform while preserving editorial workflows and production service levels.
-- **Action:** Directed a two-person contracting team on the platform migration. Wrote migration tooling, CI/CD pipelines, staging test harnesses, and rollback plans, and coordinated the cutover with internal teams and contractors. Also migrated newsletter delivery (500k recipients per month), cutting email over to a new ESP without hurting deliverability.
-- **Result:** Editorial workflows and production SLAs held through the cutover. The email cutover succeeded, and deliverability rates stayed constant throughout.
+- **Action:** Directed a two-person contracting team on the platform migration. Wrote migration tooling, CI/CD pipelines, staging test harnesses, and rollback plans, and coordinated the cutover with internal teams and contractors. Also migrated newsletter delivery (500k recipients per month), cutting email over to a new ESP without hurting deliverability. Improved PageSpeed Insights scores through server-side rendering and reduced JavaScript bundle size. Added Varnish with stale-while-revalidate and stale-while-error semantics to improve front-end resilience and availability. Developed and deployed WYSIWYG tools for the editorial team. Used OpenFeature for feature flagging during testing and iteration.
+- **Result:** Editorial workflows and production SLAs held through the cutover. The email cutover succeeded, and deliverability rates stayed constant throughout. The platform improved front-end performance and resilience, and editors gained tools to customize article content.
 
 ### Observability and Site Reliability (2024-2025)
 - **Situation:** OneNews deployments were shipping with both obvious and subtle bugs, and rollbacks had become a routine part of the development workflow.
@@ -17,13 +17,13 @@
   2. Regular performance tickets across services, such as data querying and caching.
 
 ### Global News Data Ingestion Pipeline (2024-2025)
-- **Situation:** Duplex needed to ingest and prepare vendor news content for OneNews across more than 50 regions and languages.
+- **Situation:** Duplex, a spin-out from Shift Browser, needed to ingest and prepare vendor news content for OneNews across more than 50 regions and languages. OneNews monetized browser homepages/new-tab experiences and supported experiences serving 1-2 million monthly active users.
 - **Task:** Build a batch pipeline that could produce ranked, filtered, and augmented content within a predictable cost and runtime envelope.
 - **Action:** Built the pipeline in Python using AWS Step Functions and Lambda. Orchestrated vendor ingestion, ranking, content filtering, OpenAI-powered summarization and retrieval augmentation, and writes to PostgreSQL and OpenSearch. Defined and maintained service metrics and SLOs, tuned filtering and augmentation strategies to control OpenAI spend, and optimized the workflow to complete within 15-20 minutes.
 - **Result:** Delivered an efficient, cost-controlled ingestion service supporting content for over 50 regions and languages, with measurable runtime and cost targets.
 
 ### Duplex API - Partner Integration Platform (2024-2025)
-- **Situation:** Duplex needed to provide content to external partners through a reliable, scalable API integration platform.
+- **Situation:** Duplex needed to provide homepage and news content to external partners through a reliable, scalable API integration platform after spinning out from Shift Browser.
 - **Task:** Design and build a public API for partner integration with high reliability and throughput requirements.
 - **Action:** Led development of Duplex API using AWS API Gateway and Lambda (later migrated to Fargate). Implemented multi-region active-active failover architecture for high availability. Designed API key management system for partner access control. Ensured the API met partner throughput requirements.
 - **Result:** Successfully delivered public API for partner integration. The multi-region architecture provided high availability, and the API met all partner throughput requirements. The platform enabled content distribution to external partners.
@@ -33,18 +33,24 @@
 - **Action:** Used GitHub Actions for CI/CD across all Shift and Duplex work, backed by shell (Bash) scripting to configure the CI/CD environments.
 - **Result:** Reliable and effecient CI/CD pipelines. Chromium build tasks were delegated to dedicated runner with local build caches to improve performance, reducing CI / CD time.
 
-## Shift / Redbrick
+## Shift Browser / Redbrick
+
+### Browser Search and SaaS Product Architecture (2022-2024)
+- **Situation:** Shift Browser operated in the browser/search space as a Chromium-based browser and productivity product. It monetized search-bar activity, included a SaaS synchronization offering, and served 1-2 million monthly active users.
+- **Task:** Provide architectural guidance across browser, synchronization, service migration, and monetization work.
+- **Action:** Advised six technical teams on new projects and initiatives, supported browser and synchronization architecture, and led migration of key API services into dedicated AWS accounts with CDK and CodePipeline.
+- **Result:** Improved infrastructure ownership, deployment practices, and architectural consistency across a browser product with search, SaaS, and account-management surfaces.
 
 ### OneNews Re-platform (2024)
-- **Situation:** OneNews, which powers the new tab page, was hitting scaling limits on Cloudflare Workers. The team needed to build its own content and recommendation features, and Workers wasn't mature enough to support them.
+- **Situation:** OneNews, which monetized browser homepages/new-tab experiences, was hitting scaling limits on Cloudflare Workers while serving Shift Browser's 1-2 million monthly active users. The team needed to build its own content and recommendation features, and Workers wasn't mature enough to support them.
 - **Task:** Migrate the front-end service to AWS, ahead of building a data ingestion pipeline.
 - **Action:** Gathered requirements with the OneNews team and moved them off Cloudflare's Wrangler tooling to stand-alone releases, built in parallel. Deployed the service to AWS Fargate using Shift's established patterns.
 - **Result:** The cutover completed successfully. The patterns became the foundation for the team's later products and services, and the team soon became its own entity, Duplex.
 
 ### Modular UI (2024)
-- **Situation:** The Product team planned a feature that let users drag and drop their own UI components within the app.
-- **Task:** Lead the design and first React implementation.
-- **Action:** Built a component registry, a layout engine, and a serializable layout format that synced to the server. Setup Chromatic to mark regressions in changes over time.
+- **Situation:** The Product team planned an ambitious feature that let users drag and drop UI components anywhere on the screen, inspired in part by browser drag-and-drop experiences such as Safari's but with more flexible placement.
+- **Task:** Lead the design and first React implementation while decoupling the interface from the underlying Chromium APIs.
+- **Action:** Built a component registry, flexible layout engine, and serializable layout format that synced to the server. Developed the implementation behind feature flags. Used Storybook for rapid iteration and regression testing.
 - **Result:** The first iteration proved the approach was sound and surfaced design constraints for the Product team. The design carried largely unchanged into the public launch, and the delivery team went on to add components and manage constraints.
 
 ### Shift X Upgrade / Chromium Remote Builds (2023)
