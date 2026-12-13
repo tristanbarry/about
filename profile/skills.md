@@ -8,41 +8,42 @@
 - Java
 
 ## Front end and application development
-- React / NextJs
-- Vue.Js
+- React / Next.js
+- Vue.js
 - Server-side rendering
 - Front-end bundle and performance optimization
 - WYSIWYG editor tooling
+- Storybook
 - Chromium-based browser product architecture
-- Browser search-bar and homepage/new-tab monetization systems
+- Browser search and homepage/new-tab monetization
 - SaaS synchronization and account-management systems
 
 
 ## Cloud and infrastructure
 - Hands-on Linux system administration and troubleshooting experience
-- CloudFlare (workers, CDN, etc)
+- Cloudflare (Workers, CDN)
 - Amazon Web Services (AWS)
 - AWS IAM, including least-privilege role design and security reviews
 - AWS CDK / CloudFormation
-- Terraform, Ansible
+- Terraform
 - AWS Step Functions
 - Amazon S3, SQS, Lambda, API Gateway, DynamoDB, IAM, EC2, and Elastic Beanstalk
-- AWS Code Pipeline
+- AWS CodePipeline
 - Docker
 - Kubernetes
 - Jenkins
 - Ansible
-- GitHub Actions (used for CI/CD across all Shift and Duplex work)
+- GitHub Actions (used for CI/CD across Shift and Duplex)
 - Bash / shell scripting (used to configure CI/CD environments)
-- Kubernetes home lab running k3s (personal; not yet decided whether to include on resumes)
+- Personal Kubernetes home lab running k3s
 - CI/CD pipelines
 
-## AI and applied ML
-- OpenAI API integration for summarization, retrieval augmentation, and batch content processing
-- AI pipeline design for ingestion, ranking, filtering, and augmentation workflows
-- Cost, latency, and runtime tuning for LLM-backed production workloads
+## Applied AI
+- OpenAI API integration for summarization and content enrichment in a production ingestion pipeline
+- AI pipeline design for content ingestion, ranking, filtering, and enrichment
+- Cost and runtime tuning for production AI workloads
 - Claude Code
-- GitHub CoPilot
+- GitHub Copilot
 - Spec-driven development with Spec-Kit and OpenSpec
 
 ## Data, messaging, and reliability
@@ -52,8 +53,8 @@
 - RabbitMQ
 - Varnish
 - OpenFeature
-- Service level objectives (SLOs) and reliability engineering (DataDog)
-- Observability, alerting, recording rules, and incident readiness
+- Service-level objectives (SLOs) and reliability engineering (Datadog)
+- Monitoring, alerting, and incident readiness
 - Distributed locking and workload coordination
 - Thread-pool and concurrency tuning
 - Capacity, performance, and runtime optimization
@@ -63,6 +64,6 @@
 - Platform and software architecture
 - AWS and on-premises migration planning and execution
 - Technical project leadership and cross-functional coordination
-- Architecture reviews 
-- Mentoring 
+- Architecture reviews
+- Mentoring
 - Agile and Scrum
