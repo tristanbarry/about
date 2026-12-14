@@ -8,7 +8,9 @@
 - Java
 
 ## Front end and application development
+- Node.js
 - React / Next.js
+- Nuxt.js
 - Vue.js
 - Server-side rendering
 - Front-end bundle and performance optimization
@@ -42,8 +44,7 @@
 - OpenAI API integration for summarization and content enrichment in a production ingestion pipeline
 - AI pipeline design for content ingestion, ranking, filtering, and enrichment
 - Cost and runtime tuning for production AI workloads
-- Claude Code
-- GitHub Copilot
+- Daily use of Claude Code and GitHub Copilot for software development
 - Spec-driven development with Spec-Kit and OpenSpec
 
 ## Data, messaging, and reliability

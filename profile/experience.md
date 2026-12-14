@@ -1,14 +1,14 @@
 # Experience
 
 ## Director of Technology | Duplex (a Redbrick subsidiary)
-- Dates: 2024 - 2026
+- Dates: 2024 - August 2026
 - Location: Victoria, BC
-- Context: Served in a hands-on technical leadership role across two product lines after Duplex spun out of Shift Browser. Led engineering strategy and delivery while remaining directly involved in implementation, service reliability, and operations for qz.com and OneNews. Led 10 direct reports.
+- Context: Served as a hands-on technical lead across two product lines after Duplex spun out of Shift Browser. Wrote and reviewed code daily while leading engineering strategy and delivery, making product decisions with stakeholders, and owning implementation, service reliability, and operations for qz.com and OneNews. Led 10 direct reports.
 - Scope:
   - Oversaw two technical teams and introduced Scrum to organize delivery work.
   - The teams supported two core products:
-    - Quartz (qz.com), a publishing platform used by an editorial team and serving over 100,000 user sessions per day.
-    - OneNews, an ad-supported content aggregation and recommendation platform for browser homepages and new-tab pages, provided news for 50+ regions and languages and supported experiences serving 1-2 million monthly active users.
+    - Quartz (qz.com), a publishing platform built with Next.js on Node.js, used by an editorial team and serving over 100,000 user sessions per day.
+    - OneNews, an ad-supported content aggregation and recommendation platform built with Nuxt.js on Node.js for browser homepages and new-tab pages, providing news for 50+ regions and languages and supporting experiences serving 1-2 million monthly active users.
 - Responsibilities:
   - Owned service reliability, uptime, and performance targets across qz.com and OneNews, aligning feature delivery with production service expectations.
   - Defined service-level objectives (SLOs) for 6 services, each with a 99.9% uptime target. Expanded monitoring and used missed targets to prioritize reliability and technical debt work, reducing OneNews rollbacks from roughly weekly to nearly zero.
