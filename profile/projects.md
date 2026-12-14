@@ -5,7 +5,7 @@
 ### Quartz Acquisition and Migration (2025)
 - **Situation:** Duplex acquired the qz.com publishing platform from G/O Media. The platform was powered by Payload CMS and MongoDB, served over 100,000 user sessions per day, and contained content dating back to the site's 2012 launch that had to be migrated.
 - **Task:** Oversee the technical acquisition and migrate the platform while preserving editorial workflows and production service levels.
-- **Action:** Directed a two-person contracting team on the platform migration. Coordinated the cutover with internal teams and contractors. Migrated newsletter delivery for 500,000 recipients per month to a new email service provider. Deployed WYSIWYG tools for editors and used OpenFeature feature flags for testing and iteration.
+- **Action:** Directed a two-person contracting team on the platform migration. Coordinated the cutover with internal teams and contractors. Migrated newsletter delivery for 500,000 recipients per month to a new email service provider. After the migration, built the sign-on and payment flow for the newsletter program. Deployed WYSIWYG tools for editors and used OpenFeature feature flags for testing and iteration.
 - **Result:** Preserved editorial workflows and production service-level agreements through the cutover. Newsletter deliverability remained stable. Editors gained tools to customize article content.
 
 ### Quartz Site Performance and Resilience
@@ -42,8 +42,8 @@
 ### Browser Search and SaaS Product Architecture (2022-2024)
 - **Situation:** Shift Browser operated in the browser/search space as a Chromium-based browser and productivity product. It monetized search-bar activity, included a SaaS synchronization offering, and served 1-2 million monthly active users.
 - **Task:** Provide architectural guidance across browser, synchronization, service migration, and monetization work.
-- **Action:** Advised six technical teams on new projects and initiatives, supported browser and synchronization architecture, and led migration of key API services into dedicated AWS accounts with CDK and CodePipeline.
-- **Result:** Moved key API services into dedicated AWS accounts and established shared deployment practices across six technical teams.
+- **Action:** Advised six technical teams on new projects and initiatives, supported browser and synchronization architecture, led migration of key API services into dedicated AWS accounts with CDK and CodePipeline, contributed to browser sign-in integrations with Microsoft, Google, and Facebook, and contributed to the Stripe-backed SaaS payment flow for Shift's synchronization service.
+- **Result:** Moved key API services into dedicated AWS accounts, supported account sign-in and subscription capabilities, and established shared deployment practices across six technical teams.
 
 ### Modular UI (2024)
 - **Situation:** The Product team planned an ambitious feature that let users drag and drop UI components anywhere on the screen, inspired in part by browser drag-and-drop experiences such as Safari's but with more flexible placement.

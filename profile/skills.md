@@ -19,6 +19,14 @@
 - Chromium-based browser product architecture
 - Browser search and homepage/new-tab monetization
 - SaaS synchronization and account-management systems
+- Stripe-backed subscription flows
+
+## Identity, auth, and payments
+- OAuth token and credential validation
+- Sign-in integrations with Microsoft, Google, and Facebook
+- Social sign-in integrations
+- Newsletter sign-in and payment flows
+- Stripe payment and subscription integrations
 
 
 ## Cloud and infrastructure

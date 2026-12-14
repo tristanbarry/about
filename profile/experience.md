@@ -17,6 +17,7 @@
   - Oversaw the technical integration during the Quartz acquisition, including migration planning and contractor coordination.
   - Improved Quartz PageSpeed Insights scores and front-end resilience through server-side rendering, smaller JavaScript payloads, and Varnish caching. Used OpenFeature feature flags for controlled testing and iteration.
   - Built and deployed WYSIWYG editing tools that gave the editorial team more control over article content.
+  - After the Quartz migration, built the sign-on and payment flow for the newsletter program.
   - Led development of the Duplex API, a public partner platform with multi-region failover, first on AWS API Gateway and Lambda and later on AWS Fargate.
   - Built and operated a Python news-ingestion pipeline with AWS Step Functions and Lambda. It processed about 10,000 documents a day from roughly six vendors, ranking, filtering, and enriching content with OpenAI for 50+ regions and languages before writing it to PostgreSQL and OpenSearch. Tuned runtime, retries, and article selection to hold the 95th-percentile batch runtime to 15 minutes and reduce OpenAI costs by about 40%.
   - Used Terraform for infrastructure beyond AWS, including GCP and Cloudflare.
@@ -31,6 +32,7 @@
 	- Led the design and first React implementation for an ambitious modular UI that let users drag components anywhere on screen. Decoupled the interface from Chromium APIs, developed behind feature flags, and used Storybook for rapid iteration and regression testing.
 	- Led an AWS service migration moving key API services to their own AWS accounts. Used tools like CDK and code-pipeline which introduced IaC and deployments across the delivery teams.
 	- Supported GDPR-related requests at Shift.
+	- Contributed to browser sign-in integrations with Microsoft, Google, and Facebook, and to the Stripe-backed SaaS payment flow for Shift's synchronization service.
 	- Supported architecture for browser, synchronization, and monetization systems in a product space overlapping search, browser UX, and SaaS account management.
 
 ## Software Development Engineer II | AbeBooks (an Amazon subsidiary)
