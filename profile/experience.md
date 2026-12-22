@@ -3,7 +3,7 @@
 ## Director of Technology | Duplex (a Redbrick subsidiary)
 - Dates: 2024 - August 2026
 - Location: Victoria, BC
-- Context: Served in an engineering-manager role across two product lines after Duplex spun out of Shift Browser. Grew the team from 6 to 10, initially managing the team directly before establishing a team lead who managed a sub-team members.  Continued guiding engineering strategy, delivery, product decisions, service reliability, and operations for qz.com and OneNews.
+- Context: Served in an engineering-manager role across two product lines after Duplex spun out of Shift Browser. Grew the team from 6 to 10, initially managing the team directly before putting a DevOps team lead in place who reported to me. Continued guiding engineering strategy, delivery, product decisions, service reliability, and operations for qz.com and OneNews.
 - Scope:
   - Managed the engineering teams and owned the software development lifecycle, from planning and delivery through release and production operations.
   - Managed a DevOps team responsible for provisioning and updating infrastructure.
@@ -22,6 +22,10 @@
   - Founded an AI working group to identify and deliver practical integrations across the organization. The group introduced spec-driven development in engineering teams and created a forum for cross-team knowledge sharing.
   - Oversaw the technical integration during the Quartz acquisition, including migration planning and contractor coordination.
   - Forecasted infrastructure costs for the Quartz migration, including paid third-party support from Payload CMS.
+  - Kept dependencies patched on a daily and weekly cadence, mostly through GitHub Dependabot.
+  - Maintained and tested database backups.
+  - Managed virtual server and network infrastructure through changes to infrastructure-as-code repositories.
+  - During and after the Quartz migration, reported risks and downtime to stakeholders. Post-migration uptime problems required additional developers and roadmap changes; used Datadog and observability tools to find the root cause, then correct and validate the fix.
   - Established engineering runbooks documenting how to respond to recurring operational and engineering challenges.
   - Applied defense-in-depth security practices by managing Cloudflare firewall settings, using least-privilege AWS IAM, and restricting access to critical systems to those with a business justification.
   - Improved Quartz PageSpeed Insights scores and front-end resilience through server-side rendering, smaller JavaScript payloads, and Varnish caching. Used OpenFeature feature flags for controlled testing and iteration.
@@ -41,6 +45,7 @@
 	- Led co-op hiring and onboarding and helped new co-op students integrate with the team.
 	- Led the design and first React implementation for an ambitious modular UI that let users drag components anywhere on screen. Decoupled the interface from Chromium APIs, developed behind feature flags, and used Storybook for rapid iteration and regression testing.
 	- Led an AWS service migration moving key API services to their own AWS accounts. Used tools like CDK and code-pipeline which introduced IaC and deployments across the delivery teams.
+	- Maintained and tested database backups.
 	- Contributed to building workflows that supported GDPR and CCPA compliance activities.
 	- Participated in a CyberSecure Canada security assessment to identify gaps and guide improvements needed to support handling more sensitive product data.
 	- Contributed to browser sign-in integrations with Microsoft, Google, and Facebook, and to the Stripe-backed SaaS payment flow for Shift's synchronization service.
@@ -54,6 +59,7 @@
 - Responsibilities:
   - Oversaw a project migrating an 'ingestion pipeline' from on-premise servers to AWS. 
   - Mentored colleagues and shared migration patterns with other engineers.
+  - Used Jenkins.
 	- Worked with the Amazon security team to approve a custom FTP authorization service that controlled access to seller accounts.
 	- Partnered with Customer Service on workflow improvements and seller outreach.
 

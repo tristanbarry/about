@@ -39,10 +39,9 @@
 - AWS Step Functions
 - Amazon S3, SQS, Lambda, API Gateway, DynamoDB, IAM, EC2, and Elastic Beanstalk
 - AWS CodePipeline
-- Docker
-- Kubernetes
+- Docker and Kubernetes (used professionally across roles)
 - Jenkins
-- Ansible
+- Dependency patching (GitHub Dependabot) and tested database backups
 - GitHub Actions (used for CI/CD across Shift and Duplex)
 - Bash / shell scripting (used to configure CI/CD environments)
 - Personal Kubernetes home lab running k3s
