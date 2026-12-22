@@ -5,32 +5,32 @@
 ### Quartz Acquisition and Migration (2025)
 - **Situation:** Duplex acquired the qz.com publishing platform from G/O Media. The platform was powered by Payload CMS and MongoDB, served over 100,000 user sessions per day, and contained content dating back to the site's 2012 launch that had to be migrated.
 - **Task:** Oversee the technical acquisition and migrate the platform while preserving editorial workflows and production service levels.
-- **Action:** Directed a two-person contracting team on the platform migration. Coordinated the cutover with internal teams and contractors. Migrated newsletter delivery for 500,000 recipients per month to a new email service provider. After the migration, built the sign-on and payment flow for the newsletter program. Deployed WYSIWYG tools for editors and used OpenFeature feature flags for testing and iteration.
+- **Action:** Directed a two-person contracting team on the platform migration. Coordinated the cutover with internal teams and contractors, and forecasted infrastructure costs, including paid third-party support from Payload CMS. Migrated newsletter delivery for 500,000 recipients per month to a new email service provider. After the migration, built the sign-on and payment flow for the newsletter program. Deployed WYSIWYG tools for editors and used OpenFeature feature flags for testing and iteration.
 - **Result:** Preserved editorial workflows and production service-level agreements through the cutover. Newsletter deliverability remained stable. Editors gained tools to customize article content.
 
 ### Quartz Site Performance and Resilience
-- **Situation:** Quartz served over 100,000 user sessions per day and needed improvements to page performance and front-end resilience.
-- **Task:** Improve PageSpeed Insights scores and keep pages available when backend services were slow or temporarily unavailable.
-- **Action:** Implemented server-side rendering, reduced JavaScript bundle size, and configured Varnish to serve cached pages during backend delays or outages.
-- **Result:** PageSpeed Insights scores improved by 20%, and stale content could continue to be served during backend disruptions.
+- **Situation:** Quartz served over 100,000 user sessions per day and had reliability issues related to inconsistent auto-scaling and poor caching strategies.
+- **Task:** Improve PageSpeed Insights scores and keep pages responsive when backend services were slow or temporarily unavailable.
+- **Action:** Implemented server-side rendering, reduced JavaScript bundle size, and configured Varnish to serve stale content during revalidation and backend errors. Reworked application caching and invalidation for more granular control, preventing cache expirations from sending a surge of requests to the database.
+- **Result:** PageSpeed Insights scores improved by 20%, the frontend remained responsive during backend disruptions, and database cache-expiration stampedes were prevented.
 
 ### Observability and Site Reliability (2024-2025)
 - **Situation:** OneNews deployments were shipping with both obvious and subtle bugs, and rollbacks had become a routine part of the development workflow.
 - **Task:** Reduce the bug rate and improve observability and overall quality.
-- **Action:** Introduced post-mortems to find the root cause of each bug. Added Datadog monitoring across services, including correlated logs, traces, and metrics. Worked with each technical team to define service-level objectives, then turned missed targets into reliability and performance work.
-- **Result:** Reduced OneNews rollbacks from roughly weekly to nearly zero. Follow-up work included replacing the feature-flagging solution, the leading source of rollback-causing bugs, and addressing recurring performance issues in data querying and caching.
+- **Action:** Created an incident response plan and introduced post-mortems to find the root cause of production issues. Added Datadog monitoring across services, including correlated logs, traces, and metrics. Worked with each technical team to define service-level objectives, then turned missed targets into reliability and performance work. SLO monitoring exposed high data-fetch latency on OneNews, prompting engineering work to rework the data schema.
+- **Result:** On OneNews, post-mortems identified the existing feature-flagging system as a common source of rollbacks. Dedicated engineering work to replace it with more resilient feature flagging helped reduce rollbacks from roughly weekly to nearly zero. The data-schema work also improved data-fetch performance.
 
 ### Global News Data Ingestion Pipeline (2024-2025)
 - **Situation:** Duplex, a spin-out from Shift Browser, needed to ingest and prepare vendor news content for OneNews across more than 50 regions and languages. OneNews monetized browser homepages/new-tab experiences and supported experiences serving 1-2 million monthly active users.
 - **Task:** Build a batch pipeline that prepared ranked and enriched content within predictable cost and runtime limits.
-- **Action:** Built the pipeline in Python using AWS Step Functions and Lambda. Orchestrated vendor ingestion, ranking, content filtering, OpenAI-assisted summarization and content enrichment, and writes to PostgreSQL and OpenSearch. Defined service metrics and service-level objectives, then tuned filtering and content enrichment to control OpenAI costs and runtime.
-- **Result:** Processed over 10,000 documents a day from roughly six vendors for 50+ regions and languages. Reduced OpenAI costs by 40% and held the 95th-percentile batch runtime to 15 minutes.
+- **Action:** Built a service to ingest content from multiple providers into internal data stores using Python, AWS Step Functions, and Lambda. Orchestrated ranking, content filtering, OpenAI-assisted summarization and enrichment, and writes to PostgreSQL and OpenSearch. Defined service metrics and service-level objectives, then tuned filtering and enrichment to control costs and runtime.
+- **Result:** Processed over 10,000 documents a day from roughly six vendors for 50+ regions and languages. Diversified content sources, enabled custom ranking, and removed a third-party provider from the request hot path so its outages no longer directly interrupted news delivery. Reduced OpenAI costs by 40% and held the 95th-percentile batch runtime to 15 minutes.
 
 ### Duplex API - Partner Integration Platform (2024-2025)
 - **Situation:** Duplex needed to provide homepage and news content to external partners after spinning out from Shift Browser.
 - **Task:** Design and build a public API for partner integrations.
-- **Action:** Led development of the Duplex API using AWS API Gateway and Lambda, later migrated to Fargate. Implemented multi-region failover and designed API key management for partner access.
-- **Result:** Delivered a public API for distributing content to external partners, with multi-region failover.
+- **Action:** Led development of the Duplex API, initially using AWS API Gateway and Lambda. As usage grew, directed migration to AWS Fargate to make infrastructure costs more manageable. Implemented multi-region failover and designed API key management for partner access.
+- **Result:** Delivered a public API for distributing content to external partners, with multi-region failover and more manageable infrastructure costs at scale.
 ### CI/CD with GitHub Actions and Shell Scripting (2022-2026, Shift and Duplex)
 - **Situation:** Delivery teams at Shift and Duplex needed reliable, repeatable build and deployment pipelines.
 - **Task:** Build and maintain CI/CD for the services and applications across both organizations.

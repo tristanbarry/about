@@ -33,7 +33,7 @@
 - Hands-on Linux system administration and troubleshooting experience
 - Cloudflare (Workers, CDN)
 - Amazon Web Services (AWS)
-- AWS IAM, including least-privilege role design and security reviews
+- Defense-in-depth security: Cloudflare firewall settings, least-privilege AWS IAM, and business-justified access to critical systems
 - AWS CDK / CloudFormation
 - Terraform
 - AWS Step Functions
@@ -63,16 +63,20 @@
 - Varnish
 - OpenFeature
 - Service-level objectives (SLOs) and reliability engineering (Datadog)
-- Monitoring, alerting, and incident readiness
+- Monitoring, alerting, incident response planning, and engineering runbooks
 - Distributed locking and workload coordination
 - Thread-pool and concurrency tuning
 - Capacity, performance, and runtime optimization
 
 
-## Technical leadership and delivery
-- Platform and software architecture
-- AWS and on-premises migration planning and execution
-- Technical project leadership and cross-functional coordination
-- Architecture reviews
-- Mentoring
+## Engineering leadership and people management
+- Engineering management and people leadership
+- Hiring, onboarding, coaching, mentoring, and career development
+- Performance reviews, goal setting, promotion decisions, and performance management
+- Software development lifecycle (SDLC) ownership
+- Cross-functional delivery and stakeholder coordination
+- Engineering budget tracking and infrastructure cost management
 - Agile and Scrum
+- Incident response, post-mortems, and service-level objectives (SLOs)
+- Technical strategy, platform architecture, and architecture reviews
+- AWS and on-premises migration planning and execution
