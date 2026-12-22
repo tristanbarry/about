@@ -19,7 +19,7 @@
   - Built and deployed WYSIWYG editing tools that gave the editorial team more control over article content.
   - After the Quartz migration, built the sign-on and payment flow for the newsletter program.
   - Led development of the Duplex API, a public partner platform with multi-region failover, first on AWS API Gateway and Lambda and later on AWS Fargate.
-  - Built and operated a Python news-ingestion pipeline with AWS Step Functions and Lambda. It processed about 10,000 documents a day from roughly six vendors, ranking, filtering, and enriching content with OpenAI for 50+ regions and languages before writing it to PostgreSQL and OpenSearch. Tuned runtime, retries, and article selection to hold the 95th-percentile batch runtime to 15 minutes and reduce OpenAI costs by about 40%.
+  - Built and operated a Python news-ingestion pipeline with AWS Step Functions and Lambda. It processed about 10,000 documents a day from roughly six vendors, ranking, filtering, and enriching content with OpenAI for 50+ regions and languages before writing it to PostgreSQL and OpenSearch. Tuned runtime, retries, and article selection to hold the 95th-percentile batch runtime to 15 minutes and reduce OpenAI costs by 40%.
   - Used Terraform for infrastructure beyond AWS, including GCP and Cloudflare.
 
 ## Software Architect | Shift Browser (a Redbrick subsidiary)
